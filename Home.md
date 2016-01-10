@@ -1,0 +1,2 @@
+![Screenshot](https://cloud.githubusercontent.com/assets/12720744/12223466/2eb5b5bc-b78d-11e5-888e-aa9e99453d72.png)
+Welcome to the Pomodoro-Clock wiki!
